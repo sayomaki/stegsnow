@@ -36,6 +36,8 @@
  * The output will go to outfile if specified, stdout otherwise.
  */
 
+#include <string.h>
+
 #include "snow.h"
 
 
